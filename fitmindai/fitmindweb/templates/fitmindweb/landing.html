@@ -1,0 +1,11 @@
+{% extends 'fitmindweb/base.html' %}
+
+{% block title %}Welcome to FitMind AI{% endblock %}
+
+{% block content %}
+<div class="container landing-container">
+    <h1>FitMind AI</h1>
+    <p class="subtitle">Your personal AI-powered fitness and diet companion.</p>
+    <a href="{% url 'details' %}" class="btn">Get Started</a>
+</div>
+{% endblock %}
